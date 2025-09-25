@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Management System</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">StudioPro</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#booking">Booking</a></li>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Welcome to StudioPro</h1>
+                <p>Professional studio management for creative excellence</p>
+                <a href="#booking" class="btn-primary">Book Now</a>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container">
+                <h2>About Our Studio</h2>
+                <p>We provide top-notch studio services for photographers, videographers, and artists. Our state-of-the-art facilities and professional staff ensure the best experience for your creative projects.</p>
+                <div class="about-grid">
+                    <div class="about-item">
+                        <h3>Modern Equipment</h3>
+                        <p>Latest cameras, lighting, and editing software.</p>
+                    </div>
+                    <div class="about-item">
+                        <h3>Expert Staff</h3>
+                        <p>Professional photographers and technicians.</p>
+                    </div>
+                    <div class="about-item">
+                        <h3>Flexible Scheduling</h3>
+                        <p>Book sessions at your convenience.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services">
+            <div class="container">
+                <h2>Our Services</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <h3>Photography</h3>
+                        <p>Portrait, event, and commercial photography sessions.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Videography</h3>
+                        <p>Video production, editing, and post-production services.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Studio Rental</h3>
+                        <p>Rent our fully equipped studio for your projects.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Editing Services</h3>
+                        <p>Professional photo and video editing.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="booking">
+            <div class="container">
+                <h2>Book Your Session</h2>
+                <div class="booking-container">
+                    <div class="calendar-container">
+                        <h3>Select Date</h3>
+                        <div id="calendar"></div>
+                    </div>
+                    <form id="booking-form">
+                        <h3>Booking Details</h3>
+                        <input type="text" id="name" placeholder="Full Name" required>
+                        <input type="email" id="email" placeholder="Email" required>
+                        <select id="service" required>
+                            <option value="">Select Service</option>
+                            <option value="photography">Photography</option>
+                            <option value="videography">Videography</option>
+                            <option value="studio-rental">Studio Rental</option>
+                            <option value="editing">Editing</option>
+                        </select>
+                        <input type="time" id="time" required>
+                        <textarea id="notes" placeholder="Additional Notes"></textarea>
+                        <button type="submit" class="btn-primary">Submit Booking</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section id="dashboard">
+            <div class="container">
+                <h2>Admin Dashboard</h2>
+                <div class="dashboard-tabs">
+                    <button class="tab-btn active" data-tab="bookings">Bookings</button>
+                    <button class="tab-btn" data-tab="clients">Clients</button>
+                    <button class="tab-btn" data-tab="staff">Staff</button>
+                </div>
+                <div id="dashboard-content">
+                    <div id="bookings-tab" class="tab-content active">
+                        <table id="bookings-table">
+                            <thead>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>Email</th>
+                                    <th>Service</th>
+                                    <th>Date</th>
+                                    <th>Time</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!-- Dynamic content -->
+                            </tbody>
+                        </table>
+                    </div>
+                    <div id="clients-tab" class="tab-content">
+                        <table id="clients-table">
+                            <thead>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>Email</th>
+                                    <th>Phone</th>
+                                    <th>Bookings</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!-- Dynamic content -->
+                            </tbody>
+                        </table>
+                    </div>
+                    <div id="staff-tab" class="tab-content">
+                        <table id="staff-table">
+                            <thead>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>Role</th>
+                                    <th>Email</th>
+                                    <th>Availability</th>
+                                    <th>Assignments</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!-- Dynamic content -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <h2>Contact Us</h2>
+                <div class="contact-info">
+                    <div>
+                        <h3>Address</h3>
+                        <p>123 Studio Street<br>Creative City, CC 12345</p>
+                    </div>
+                    <div>
+                        <h3>Phone</h3>
+                        <p>(555) 123-4567</p>
+                    </div>
+                    <div>
+                        <h3>Email</h3>
+                        <p>info@studiopro.com</p>
+                    </div>
+                </div>
+                <form id="contact-form">
+                    <input type="text" placeholder="Name" required>
+                    <input type="email" placeholder="Email" required>
+                    <textarea placeholder="Message" required></textarea>
+                    <button type="submit" class="btn-primary">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 StudioPro. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
